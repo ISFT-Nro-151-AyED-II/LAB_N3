@@ -1,0 +1,42 @@
+<mxfile host="65bd71144e">
+    <diagram id="j4XtclsKI-dQ6tV4maGV" name="Page-1">
+        <mxGraphModel dx="572" dy="379" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="11" style="edgeStyle=none;html=1;entryX=0.996;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="2" target="7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" value="Articulos" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;" vertex="1" parent="1">
+                    <mxGeometry x="390" y="80" width="200" height="144" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="2">
+                    <mxGeometry y="26" width="200" height="8" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="    def abrir(self):&#10;    def alta(self, datos):&#10;    def consulta(self, datos):&#10;    def recuperar_todos(self):&#10;    def baja(self, datos):&#10;    def modificacion(self, datos):" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="2">
+                    <mxGeometry y="34" width="200" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="FormularioArticulos" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="80" width="330" height="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="self.articulo1=articulos.Articulos()&#10;self.ventana1=tk.Tk()&#10;self.cuaderno1 = ttk.Notebook(self.ventana1)  &#10;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="6">
+                    <mxGeometry y="26" width="330" height="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="6">
+                    <mxGeometry y="90" width="330" height="8" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" value="def __init__(self):&#10;&#10;       # Atributos de Instancia&#10;        self.articulo1=articulos.Articulos()&#10;        self.ventana1=tk.Tk()&#10;        self.ventana1.title(&quot;Mantenimiento de artículos&quot;)&#10;        self.cuaderno1 = ttk.Notebook(self.ventana1)&#10;        &#10;       # llama a Metodos desde el Constructor&#10;        self.carga_articulos()&#10;        self.consulta_por_codigo()&#10;        self.listado_completo()&#10;        self.borrado()&#10;        self.modificar()&#10;        self.cuaderno1.grid(column=0, row=0, padx=10, pady=10)&#10;        self.ventana1.mainloop()&#10;&#10;# Metodos Implementados&#10;def carga_articulos(self):&#10;def agregar(self):&#10;def consulta_por_codigo(self):&#10;def consultar(self):&#10;def listado_completo(self):&#10;def listar(self):&#10;def borrado(self):&#10;def borrar(self):&#10;def modificar(self):&#10;def modifica(self):&#10;def consultar_mod(self):&#10;&#10;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#3cc3c1;" vertex="1" parent="6">
+                    <mxGeometry y="98" width="330" height="382" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" style="edgeStyle=none;html=1;" edge="1" parent="1" source="12" target="9">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="230" y="390" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="12" value="&lt;div style=&quot;color: rgb(212, 212, 212); background-color: rgb(30, 30, 30); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; line-height: 19px;&quot;&gt;&lt;span style=&quot;color: #9cdcfe;&quot;&gt;aplicacion1&lt;/span&gt;=&lt;span style=&quot;color: #4ec9b0;&quot;&gt;FormularioArticulos&lt;/span&gt;()&lt;/div&gt;" style="html=1;" vertex="1" parent="1">
+                    <mxGeometry x="200" y="700" width="280" height="50" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
